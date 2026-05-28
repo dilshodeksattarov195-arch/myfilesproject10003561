@@ -1,0 +1,9 @@
+body { background: #1d81ac; margin: 0; font-family: sans-serif; }
+.analytics-view { padding: 36px; display: flex; }
+.block-cart-0 { color: #11a495; font-size: 20px; margin-bottom: 5px; }
+.block-database-1 { color: #ea42e8; font-size: 18px; margin-bottom: 5px; }
+.block-email-2 { color: #6659d3; font-size: 18px; margin-bottom: 5px; }
+.block-helper-3 { color: #9be37c; font-size: 18px; margin-bottom: 5px; }
+.block-config-4 { color: #fa2091; font-size: 17px; margin-bottom: 5px; }
+.block-metrics-5 { color: #7579c2; font-size: 18px; margin-bottom: 5px; }
+.block-payment-6 { color: #770e39; font-size: 13px; margin-bottom: 5px; }
